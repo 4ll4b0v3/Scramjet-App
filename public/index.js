@@ -53,7 +53,7 @@ async function launchHappyWheels() {
     frame.frame.id = "sj-frame";
     document.body.appendChild(frame.frame);
 
-    frame.go("https://totaljerkface.com/happy-wheels-js/index.tjf");
+    frame.go("https://happywheels-mirror.vercel.app/scramjet/https%3A%2F%2Ftotaljerkface.com%2Fhappy_wheels.tjf");
 }
 
 launchHappyWheels().catch(console.error);
